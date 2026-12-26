@@ -5,6 +5,7 @@ header {position:relative;height:clamp(260px,75vw,350px);border-bottom:4px solid
 img {display:block;width:100%;height:auto;image-rendering:pixelated}
 picture img {height:100%}
 picture {display:block;height:100%}
+header canvas {position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 h1 {position:absolute;width:92%;top:21%;left:4%}
 nav {position:absolute;right:12px;top:8px;background:#252749;border:2px solid #52557b;box-shadow:0 3px #121329}
 nav:not([hidden]) {display:flex}
