@@ -8,6 +8,9 @@
   if (!ctx) return;
   canvas.height = 348;
   canvas.setAttribute('aria-hidden', 'true');
+  // Placed here and not only in the style sheet: a browser holding an older style sheet would otherwise show the
+  // canvas loose in the page.
+  canvas.style.cssText = 'position:absolute;inset:0;left:0;top:0;width:100%;height:100%;image-rendering:pixelated';
   let seen = true, last = 0, running = false;
   const START = 0.18, FRAME = 1000 / 24, began = performance.now();
   function draw(now) {
